@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating and Removing Elements</title>
+</head>
+<body>
+    <button onclick="add()">ADD PARAGRAPH</button>
+    <button onclick="Remove()">REMOVE PARAGRAPH</button>
+    <div id="empty"></div>
+</body>
+<script>
+    let a=[]
+    let p;
+function add(){
+    const add=document.createElement('p')
+add.innerText=`THIS IS A NEW PARA
+`
+document.getElementById('empty').appendChild(add)
+a.push(add)
+}
+
+function Remove(){
+if(a.length>0){
+    const lastpara=a[a.length-1]
+  const remove=  document.getElementById('empty')
+  remove.removeChild(lastpara)
+    a.pop()
+}
+  }
+    
+</script>
+</html>
